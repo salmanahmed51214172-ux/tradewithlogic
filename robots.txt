@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salmanahmed51214172-ux.github.io/tradewithlogic/sitemap.xml
